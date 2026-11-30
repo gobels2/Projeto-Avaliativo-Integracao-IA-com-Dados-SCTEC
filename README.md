@@ -74,7 +74,7 @@ KNN (dados escalonados):
 
 O overfitting aparece no KNN com K=1 e na árvore com `max_depth` 10 e None: a acurácia de treino chega perto de 100% e a de teste não acompanha.
 
-Modelo escolhido: KNN com K=5, com 99,29% de acurácia no teste, contra 98,83% da árvore com `max_depth=3`. A diferença é pequena (0,46 ponto percentual), e a árvore continua sendo uma boa opção quando for preciso explicar as regras da decisão, porque ela não precisa de escalonamento.
+Modelo escolhido: KNN com K=5, com 99,29% de acurácia no teste, contra 98,83% da árvore com `max_depth=3`. A diferença é pequena (0,46 ponto percentual). A árvore continua sendo uma boa opção quando for preciso explicar as regras da decisão, e ela não precisa de escalonamento.
 
 ## Tecnologias
 
