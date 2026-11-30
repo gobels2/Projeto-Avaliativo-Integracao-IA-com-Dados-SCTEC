@@ -8,6 +8,10 @@ Um prédio com sensores IoT precisa saber se uma sala está ocupada ou vazia, pa
 
 A variável alvo é `Occupancy`: 1 para sala ocupada e 0 para sala vazia.
 
+## Vídeo de apresentação
+
+Vídeo de 4 minutos e 25 segundos com o objetivo do projeto, a demonstração do notebook, como executar, a organização das branches, as escolhas técnicas e as melhorias: [assistir no Google Drive](https://drive.google.com/file/d/1LjJwRcqk_I-smpqTj84NXvEXPVK1Ej2q/view?usp=sharing).
+
 ## Base de dados
 
 Occupancy Detection Dataset, do UCI Machine Learning Repository, na versão disponibilizada no enunciado do projeto. O arquivo fica em `data/occupancy_completo.csv` e tem 20.560 leituras, de 02/02/2015 a 18/02/2015.
@@ -128,6 +132,7 @@ A `develop` concentra o trabalho. Cada etapa foi feita em uma branch `feature/..
 | `feature/fase6-hiperparametros` | testes de K e de max_depth |
 | `feature/fase7-avaliacao` | acurácia final e veredito |
 | `feature/readme` | documentação |
+| `feature/link-video` | link do vídeo de apresentação |
 
 ## Melhorias que podem ser aplicadas
 
