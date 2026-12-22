@@ -1,5 +1,12 @@
 # Detecção de Ocupação de Salas com Sensores IoT
 
+## O projeto em um minuto
+
+- **Pergunta:** dá para saber se uma sala está ocupada só com sensores de temperatura, umidade, luz e CO2?
+- **Resultado:** o modelo escolhido (KNN com K=5) acertou 99,29% das 4.112 leituras de teste. Responder sempre "vazia" acertaria 76,9%.
+- **Limite:** treino e teste foram sorteados entre leituras do mesmo período, feitas minuto a minuto, e o K foi escolhido pelo resultado no próprio conjunto de teste. Em outros dias a acurácia pode ser menor.
+- **Como ver sem instalar nada:** o [notebook](deteccao_ocupacao.ipynb) abre direto no GitHub, com as tabelas e os gráficos já calculados.
+
 Projeto Avaliativo do curso Integração de IA com Dados (SCTEC Aperfeiçoar).
 
 ## O problema
@@ -15,6 +22,8 @@ Vídeo de 4 minutos e 25 segundos com o objetivo do projeto, a demonstração do
 ## Base de dados
 
 Occupancy Detection Dataset, do UCI Machine Learning Repository, na versão disponibilizada no enunciado do projeto. O arquivo fica em `data/occupancy_completo.csv` e tem 20.560 leituras, de 02/02/2015 a 18/02/2015.
+
+Licença da base: Creative Commons Attribution 4.0 International (CC BY 4.0), conforme a página do conjunto no UCI. Autor: Luis Candanedo. DOI: https://doi.org/10.24432/C5X01N.
 
 | Coluna | Significado |
 |---|---|
